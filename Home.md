@@ -1,1 +1,2 @@
-Welcome to the libuv wiki!
+## Resources
+* [An introduction to libuv](http://nikhilm.github.com/uvbook/)

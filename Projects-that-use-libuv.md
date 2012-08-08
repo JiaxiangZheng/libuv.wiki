@@ -1,5 +1,4 @@
-
-Feel free to clobber this page and add projects. But please make it better in the process.
+Feel free to clobber this page and/or add projects. But please make it better in the process.
 
 * Node.js (Javascript binding): http://www.nodejs.org/
 * Luvit (Lua binding): http://luvit.io

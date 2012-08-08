@@ -1,1 +1,8 @@
-first
+
+Feel free to clobber this page and add projects. But please make it better in the process.
+
+* Node.js (Javascript binding): http://www.nodejs.org/
+* Luvit (Lua binding): http://luvit.io
+* Pyuv (Python binding): https://github.com/saghul/pyuv
+* Rust runtime: http://www.rust-lang.org/
+* Julia runtime: http://julialang.org/

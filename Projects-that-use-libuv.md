@@ -5,3 +5,4 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * Pyuv (Python binding): https://github.com/saghul/pyuv
 * Rust runtime: http://www.rust-lang.org/
 * Julia runtime: http://julialang.org/
+* LibuvSharp (C# bindings): http://github.com/txdv/LibuvSharp

@@ -7,3 +7,4 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * Julia runtime: http://julialang.org/
 * LibuvSharp (C# binding): http://github.com/txdv/LibuvSharp
 * lev (Lua binding) https://github.com/connectFree/lev
+* p5-UV (Perl5 binding) https://github.com/typester/p5-UV

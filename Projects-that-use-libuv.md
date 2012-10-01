@@ -9,3 +9,4 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * lev (Lua binding) https://github.com/connectFree/lev
 * p5-UV (Perl5 binding) https://github.com/typester/p5-UV
 * php-uv (PHP binding) https://github.com/chobie/php-uv
+* uvrb (Ruby binding) https://github.com/avalanche123/uvrb

@@ -10,3 +10,4 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * p5-UV (Perl5 binding) https://github.com/typester/p5-UV
 * php-uv (PHP binding) https://github.com/chobie/php-uv
 * uvrb (Ruby binding) https://github.com/avalanche123/uvrb
+* node.native (C++11 wrapper) https://github.com/d5/node.native.git

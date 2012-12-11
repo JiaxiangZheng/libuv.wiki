@@ -11,3 +11,4 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * php-uv (PHP binding) https://github.com/chobie/php-uv
 * uvrb (Ruby binding) https://github.com/avalanche123/uvrb
 * node.native (C++11 wrapper) https://github.com/d5/node.native.git
+* mo (Scheme guile libuv runtime) https://github.com/wehu/mo

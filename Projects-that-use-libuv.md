@@ -2,13 +2,14 @@ Feel free to clobber this page and/or add projects. But please make it better in
 
 * Node.js (Javascript binding): http://www.nodejs.org/
 * Luvit (Lua binding): http://luvit.io
-* Pyuv (Python binding): https://github.com/saghul/pyuv
-* Rust runtime: http://www.rust-lang.org/
-* Julia runtime: http://julialang.org/
-* LibuvSharp (C# binding): http://github.com/txdv/LibuvSharp
 * lev (Lua binding) https://github.com/connectFree/lev
+* Pyuv (Python binding): https://github.com/saghul/pyuv
+* LibuvSharp (C# binding): http://github.com/txdv/LibuvSharp
 * p5-UV (Perl5 binding) https://github.com/typester/p5-UV
 * php-uv (PHP binding) https://github.com/chobie/php-uv
 * uvrb (Ruby binding) https://github.com/avalanche123/uvrb
+* mruby-uv (mruby binding) https://github.com/mattn/mruby-uv
 * node.native (C++11 wrapper) https://github.com/d5/node.native.git
 * mo (Scheme guile libuv runtime) https://github.com/wehu/mo
+* Rust runtime: http://www.rust-lang.org/
+* Julia runtime: http://julialang.org/

@@ -11,6 +11,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * mruby-uv (mruby binding) https://github.com/mattn/mruby-uv
 * go-uv (Go binding) https://github.com/mattn/go-uv
 * ooc-uv (ooc binding) https://github.com/nddrylliog/ooc-uv
+* uv-dylan (dylang binding) https://github.com/waywardmonkeys/uv-dylan
 * node.native (C++11 wrapper) https://github.com/d5/node.native.git
 * mo (Scheme guile libuv runtime) https://github.com/wehu/mo
 * Rust runtime: http://www.rust-lang.org/

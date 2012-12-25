@@ -9,6 +9,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * php-uv (PHP binding) https://github.com/chobie/php-uv
 * uvrb (Ruby binding) https://github.com/avalanche123/uvrb
 * mruby-uv (mruby binding) https://github.com/mattn/mruby-uv
+* go-uv (Go binding) https://github.com/mattn/go-uv
 * node.native (C++11 wrapper) https://github.com/d5/node.native.git
 * mo (Scheme guile libuv runtime) https://github.com/wehu/mo
 * Rust runtime: http://www.rust-lang.org/

@@ -16,3 +16,4 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * mo (Scheme guile libuv runtime) https://github.com/wehu/mo
 * Rust runtime: http://www.rust-lang.org/
 * Julia runtime: http://julialang.org/
+* racer (Ruby web server written as an C extension) git://github.com/charliesome/racer.git

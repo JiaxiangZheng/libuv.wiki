@@ -8,6 +8,8 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * p5-UV (Perl5 binding) https://github.com/typester/p5-UV
 * php-uv (PHP binding) https://github.com/chobie/php-uv
 * uvrb (Ruby binding) https://github.com/avalanche123/uvrb
+* ruv (Ruby binding) https://github.com/aq1018/ruv
+* rbuv (Ruby binding) https://github.com/rbuv/rbuv
 * mruby-uv (mruby binding) https://github.com/mattn/mruby-uv
 * go-uv (Go binding) https://github.com/mattn/go-uv
 * ooc-uv (ooc binding) https://github.com/nddrylliog/ooc-uv

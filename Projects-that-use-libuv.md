@@ -2,6 +2,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 
 * Node.js (Javascript binding): http://www.nodejs.org/
 * Luvit (Lua binding): http://luvit.io
+* luv (Lua binding): https://github.com/creationix/luv
 * lev (Lua binding) https://github.com/connectFree/lev
 * Pyuv (Python binding): https://github.com/saghul/pyuv
 * LibuvSharp (C# binding): http://github.com/txdv/LibuvSharp

@@ -21,3 +21,4 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * Rust runtime: http://www.rust-lang.org/
 * Julia runtime: http://julialang.org/
 * racer (Ruby web server written as an C extension): https://github.com/charliesome/racer
+* spider-gazelle (ruby web server using libuv bindings) https://github.com/cotag/spider-gazelle

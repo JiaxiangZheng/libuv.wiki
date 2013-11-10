@@ -8,6 +8,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * LibuvSharp (C# binding): http://github.com/txdv/LibuvSharp
 * p5-UV (Perl5 binding) https://github.com/typester/p5-UV
 * php-uv (PHP binding) https://github.com/chobie/php-uv
+* libuv (Ruby binding) https://github.com/cotag/libuv
 * uvrb (Ruby binding) https://github.com/avalanche123/uvrb
 * ruv (Ruby binding) https://github.com/aq1018/ruv
 * rbuv (Ruby binding) https://github.com/rbuv/rbuv

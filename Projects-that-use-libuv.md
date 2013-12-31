@@ -23,3 +23,4 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * racer (Ruby web server written as an C extension): https://github.com/charliesome/racer
 * spider-gazelle (ruby web server using libuv bindings) https://github.com/cotag/spider-gazelle
 * httpuv (HTTP and WebSocket server library for R) https://github.com/rstudio/httpuv
+* Node.app (Node.js-compatible interface for JavaScriptCore/iOS) http://nodeapp.org https://github.com/node-app/Nodelike

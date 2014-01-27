@@ -1,6 +1,6 @@
 Feel free to clobber this page and/or add projects. But please make it better in the process.
 
-## Apps / VM
+### Apps / VM
 * [node.js](http://www.nodejs.org/): Javascript (using Google's V8) + libuv
 * [node.native](https://github.com/d5/node.native): node.js-like API for C++11
 * [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
@@ -11,7 +11,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Node.app](http://nodeapp.org): Node.js-compatible interface for JavaScriptCore/iOS
 * [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
 
-## Bindings
+### Bindings
 * Ruby
    * [libuv](https://github.com/cotag/libuv)
    * [uvrb](https://github.com/avalanche123/uvrb)

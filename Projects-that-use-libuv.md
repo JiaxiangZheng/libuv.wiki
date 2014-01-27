@@ -24,3 +24,4 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * spider-gazelle (ruby web server using libuv bindings) https://github.com/cotag/spider-gazelle
 * httpuv (HTTP and WebSocket server library for R) https://github.com/rstudio/httpuv
 * Node.app (Node.js-compatible interface for JavaScriptCore/iOS) http://nodeapp.org https://github.com/node-app/Nodelike
+* [MoarVM](https://github.com/MoarVM/MoarVM) (a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org))

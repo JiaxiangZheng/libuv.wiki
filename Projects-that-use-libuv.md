@@ -1,14 +1,14 @@
 Feel free to clobber this page and/or add projects. But please make it better in the process.
 
 ## Apps / VM
-* Node.js (Javascript binding): http://www.nodejs.org/
-* node.native (C++11 wrapper) https://github.com/d5/node.native.git , maintained version: https://github.com/kylemartin/node.native/tree/v0.1.0
-* mo (Scheme guile libuv runtime) https://github.com/wehu/mo
-* Rust runtime: http://www.rust-lang.org/
-* Julia runtime: http://julialang.org/
-* racer (Ruby web server written as an C extension): https://github.com/charliesome/racer
-* spider-gazelle (ruby web server using libuv bindings) https://github.com/cotag/spider-gazelle
-* Node.app (Node.js-compatible interface for JavaScriptCore/iOS) http://nodeapp.org https://github.com/node-app/Nodelike
+* [node.js](http://www.nodejs.org/): Javascript (using Google's V8) + libuv
+* [node.native](https://github.com/d5/node.native): node.js-like API for C++11
+* [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
+* [Rust](http://www.rust-lang.org/) runtime
+* [Julia](http://julialang.org/) runtime 
+* [racer](https://github.com/charliesome/racer): Ruby web server written as an C extension
+* [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
+* [Node.app](http://nodeapp.org): Node.js-compatible interface for JavaScriptCore/iOS
 * [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
 
 ## Bindings

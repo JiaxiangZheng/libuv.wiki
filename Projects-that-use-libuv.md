@@ -12,19 +12,31 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
 
 ## Bindings
-* Luvit (Lua binding): http://luvit.io
-* luv (Lua binding): https://github.com/creationix/luv
-* lev (Lua binding) https://github.com/connectFree/lev
-* Pyuv (Python binding): https://github.com/saghul/pyuv
-* LibuvSharp (C# binding): http://github.com/txdv/LibuvSharp
-* p5-UV (Perl5 binding) https://github.com/typester/p5-UV
-* php-uv (PHP binding) https://github.com/chobie/php-uv
-* libuv (Ruby binding) https://github.com/cotag/libuv
-* uvrb (Ruby binding) https://github.com/avalanche123/uvrb
-* ruv (Ruby binding) https://github.com/aq1018/ruv
-* rbuv (Ruby binding) https://github.com/rbuv/rbuv
-* mruby-uv (mruby binding) https://github.com/mattn/mruby-uv
-* go-uv (Go binding) https://github.com/mattn/go-uv
-* ooc-uv (ooc binding) https://github.com/nddrylliog/ooc-uv
-* uv-dylan (dylang binding) https://github.com/waywardmonkeys/uv-dylan
-* httpuv (HTTP and WebSocket server library for R) https://github.com/rstudio/httpuv
+* Ruby
+   * [libuv](https://github.com/cotag/libuv)
+   * [uvrb](https://github.com/avalanche123/uvrb)
+   * [ruv](https://github.com/aq1018/ruv)
+   * [rbuv](https://github.com/rbuv/rbuv)
+   * [mruby-uv](https://github.com/mattn/mruby-uv): mruby binding
+* Lua
+   * [Luvit](http://luvit.io)
+   * [luv](https://github.com/creationix/luv)
+   * [lev](https://github.com/connectFree/lev)
+* Python
+   * [Pyuv](https://github.com/saghul/pyuv)
+* C#
+   * [http://github.com/txdv/LibuvSharp](LibuvSharp)
+* Perl 5
+   * [UV](https://metacpan.org/pod/UV)
+* Perl 6
+   * [MoarVM](https://github.com/MoarVM/MoarVM) [uses](http://6guts.wordpress.com/2013/05/31/moarvm-a-virtual-machine-for-nqp-and-rakudo/) libuv
+* PHP
+   * [php-uv](https://github.com/chobie/php-uv)
+* Go
+   * [go-uv](https://github.com/mattn/go-uv)
+* ooc
+   * [ooc-uv](https://github.com/nddrylliog/ooc-uv)
+* dylan
+   * [uv-dylan](https://github.com/waywardmonkeys/uv-dylan)
+* R
+   * [httpuv](https://github.com/rstudio/httpuv): HTTP and WebSocket server library for R

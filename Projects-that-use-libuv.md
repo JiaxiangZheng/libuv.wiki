@@ -3,6 +3,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 ### Apps / VM
 * [node.js](http://www.nodejs.org/): Javascript (using Google's V8) + libuv
 * [node.native](https://github.com/d5/node.native): node.js-like API for C++11
+* [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
 * [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
 * [Rust](http://www.rust-lang.org/) runtime
 * [Julia](http://julialang.org/) runtime 
@@ -22,6 +23,8 @@ Feel free to clobber this page and/or add projects. But please make it better in
    * [Luvit](http://luvit.io)
    * [luv](https://github.com/creationix/luv)
    * [lev](https://github.com/connectFree/lev)
+* C++11
+   * [uvpp](https://github.com/larroy/uvpp)
 * Python
    * [Pyuv](https://github.com/saghul/pyuv)
 * C#

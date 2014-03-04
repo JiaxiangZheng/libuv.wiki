@@ -11,6 +11,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
 * [Node.app](http://nodeapp.org): Node.js-compatible interface for JavaScriptCore/iOS
 * [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
+* [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
 
 ### Bindings
 * Ruby

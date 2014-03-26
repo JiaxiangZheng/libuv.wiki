@@ -13,6 +13,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [racer](https://github.com/charliesome/racer): Ruby web server written as an C extension
 * [Rust](http://www.rust-lang.org/) runtime
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
+* [Urbit](http://urbit.org) runtime
 
 ### Bindings
 * Ruby

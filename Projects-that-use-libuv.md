@@ -1,17 +1,18 @@
 Feel free to clobber this page and/or add projects. But please make it better in the process.
 
 ### Apps / VM
+* [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
+* [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
+* [Julia](http://julialang.org/) runtime 
+* [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
+* [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
+* [Neovim](http://neovim.org/): A major refactor of Vim.
+* [Node.app](http://nodeapp.org): Node.js-compatible interface for JavaScriptCore/iOS
 * [node.js](http://www.nodejs.org/): Javascript (using Google's V8) + libuv
 * [node.native](https://github.com/d5/node.native): node.js-like API for C++11
-* [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
-* [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
-* [Rust](http://www.rust-lang.org/) runtime
-* [Julia](http://julialang.org/) runtime 
 * [racer](https://github.com/charliesome/racer): Ruby web server written as an C extension
+* [Rust](http://www.rust-lang.org/) runtime
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
-* [Node.app](http://nodeapp.org): Node.js-compatible interface for JavaScriptCore/iOS
-* [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
-* [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
 
 ### Bindings
 * Ruby

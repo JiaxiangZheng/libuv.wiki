@@ -32,6 +32,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
    * [Pyuv](https://github.com/saghul/pyuv)
 * C#
    * [LibuvSharp](http://github.com/txdv/LibuvSharp)
+   * [Kestrel Http Server] (https://github.com/aspnet/KestrelHttpServer)
 * Perl 5
    * [UV](https://metacpan.org/pod/UV)
 * Perl 6

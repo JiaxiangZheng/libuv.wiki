@@ -4,6 +4,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
 * [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
 * [Julia](http://julialang.org/) runtime 
+* [Kestrel] (https://github.com/aspnet/KestrelHttpServer) web server (C# + libuv + [aspnetvnext](http://github.com/aspnet))
 * [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
 * [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
 * [Neovim](http://neovim.org/): A major refactor of Vim.
@@ -14,7 +15,6 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Rust](http://www.rust-lang.org/) runtime
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
 * [Urbit](http://urbit.org) runtime
-* [Kestrel Http Server] (https://github.com/aspnet/KestrelHttpServer) web server (C# + libuv + aspnetvnext)
 
 ### Bindings
 * Ruby

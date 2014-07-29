@@ -11,6 +11,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Node.app](http://nodeapp.org): Node.js-compatible interface for JavaScriptCore/iOS
 * [node.js](http://www.nodejs.org/): Javascript (using Google's V8) + libuv
 * [node.native](https://github.com/d5/node.native): node.js-like API for C++11
+* [avatar.js](https://avatar-js.java.net/): Node APIs for Java
 * [racer](https://github.com/charliesome/racer): Ruby web server written as an C extension
 * [Rust](http://www.rust-lang.org/) runtime
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
@@ -47,3 +48,5 @@ Feel free to clobber this page and/or add projects. But please make it better in
    * [uv-dylan](https://github.com/waywardmonkeys/uv-dylan)
 * R
    * [httpuv](https://github.com/rstudio/httpuv): HTTP and WebSocket server library for R
+* Java
+   * [libuv-java](https://java.net/projects/avatar-js/sources/libuv-java/show): Java bindings

@@ -1,4 +1,4 @@
-#### Ubuntu and mingw toolchain
+#### Ubuntu and MinGW toolchain
 
 Ubuntu 12.04 mingw-w64 package is missing some definitions needed to build libuv, the following commands can be used to patch libuv sources and work around the problem:
 
@@ -15,6 +15,7 @@ EOF
 # patch src/win/util.c to include the generated header after winsock2.h include
 sed -i '/#include <winsock2.h>/a#include ".\/missing.h"' src/win/util.c
 ```
+NOTE: this is not a problem with recent versions of the MinGW-w64 toolchain.
 
 Install the required mingw packages with `sudo apt-get install binutils-mingw-w64-x86-64 gcc-mingw-w64-x86-64`, then:
 

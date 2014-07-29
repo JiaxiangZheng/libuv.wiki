@@ -1,4 +1,4 @@
-#### Ubuntu and MinGW toolchain
+#### Ubuntu and MinGW-w64 toolchain
 
 Ubuntu 12.04 mingw-w64 package is missing some definitions needed to build libuv, the following commands can be used to patch libuv sources and work around the problem:
 

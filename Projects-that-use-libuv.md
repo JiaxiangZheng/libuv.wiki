@@ -16,6 +16,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Rust](http://www.rust-lang.org/) runtime
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
 * [Urbit](http://urbit.org) runtime
+* [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
 
 ### Bindings
 * Ruby

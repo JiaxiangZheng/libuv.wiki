@@ -17,6 +17,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
 * [Urbit](http://urbit.org) runtime
 * [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
+* [libAttachSQL](http://libattachsql.org/): A lightweight C connector for MySQL servers
 
 ### Bindings
 * Ruby

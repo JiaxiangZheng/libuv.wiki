@@ -32,7 +32,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
    * [luv](https://github.com/creationix/luv)
    * [lev](https://github.com/connectFree/lev)
 * C++11
-   * [uvpp](https://github.com/larroy/uvpp)
+   * [uvpp](https://github.com/larroy/uvpp) - Not complete, exposes very few aspects of `libuv`
 * Python
    * [Pyuv](https://github.com/saghul/pyuv)
 * C#

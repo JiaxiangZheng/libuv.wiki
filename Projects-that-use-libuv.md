@@ -31,6 +31,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
    * [Luvit](http://luvit.io)
    * [luv](https://github.com/creationix/luv)
    * [lev](https://github.com/connectFree/lev)
+   * [lluv](https://github.com/moteus/lua-lluv)
 * C++11
    * [uvpp](https://github.com/larroy/uvpp) - Not complete, exposes very few aspects of `libuv`
 * Python

@@ -20,6 +20,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
 * [Urbit](http://urbit.org) runtime
 * [nodeuv](https://github.com/nodeuv) An organization with several c++ wrappers for libs which are used in node.js.
+* [luaw](https://github.com/raksoras/luaw) Lua web server backed by libuv
 
 ### Other
 * [biicode](https://www.biicode.com/lasote/lasote/libuv/v1.x): C/C++ dependency manager

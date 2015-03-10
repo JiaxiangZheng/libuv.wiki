@@ -16,7 +16,6 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [node.native](https://github.com/d5/node.native): node.js-like API for C++11
 * [potion](https://github.com/perl11/potion)/[p2](https://github.com/perl11/p2) runtime
 * [racer](https://github.com/charliesome/racer): Ruby web server written as an C extension
-* [Rust](http://www.rust-lang.org/) runtime
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
 * [Urbit](http://urbit.org) runtime
 * [nodeuv](https://github.com/nodeuv) An organization with several c++ wrappers for libs which are used in node.js.

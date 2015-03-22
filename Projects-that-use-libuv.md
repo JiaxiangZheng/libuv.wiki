@@ -22,6 +22,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Urbit](http://urbit.org) runtime
 * [nodeuv](https://github.com/nodeuv) An organization with several c++ wrappers for libs which are used in node.js.
 * [luaw](https://github.com/raksoras/luaw) Lua web server backed by libuv
+* [Haywire](https://github.com/kellabyte/Haywire) asynchronous HTTP server
 
 ### Other
 * [biicode](https://www.biicode.com/lasote/lasote/libuv/v1.x): C/C++ dependency manager

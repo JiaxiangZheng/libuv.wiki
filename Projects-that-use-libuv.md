@@ -28,6 +28,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 
 ### Other
 * [biicode](https://www.biicode.com/lasote/lasote/libuv/v1.x): C/C++ dependency manager
+* [libuv-cmake](https://github.com/tamaskenez/libuv-cmake): Fork to build libuv and tests with CMake
 
 ### Bindings
 * Ruby

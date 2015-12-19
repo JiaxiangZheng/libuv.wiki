@@ -25,6 +25,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Haywire](https://github.com/kellabyte/Haywire) Asynchronous HTTP server
 * [H2O](https://github.com/h2o/h2o) An optimized HTTP server with support for HTTP/1.x and HTTP/2
 * [Knot DNS Resolver](https://gitlab.labs.nic.cz/knot/resolver) A minimalistic DNS caching resolver
+* [Suave](http://suave.io/) A simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition
 
 ### Other
 * [biicode](https://www.biicode.com/lasote/lasote/libuv/v1.x): C/C++ dependency manager
